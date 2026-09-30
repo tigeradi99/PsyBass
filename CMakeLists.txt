@@ -52,6 +52,8 @@ target_link_libraries(PsyBass PRIVATE sdk vstgui_support)
 smtg_target_add_plugin_resources(PsyBass
         RESOURCES
         "resource/psybass.uidesc"
+        "resource/psyBass_UI.png"
+        "resource/psybass_osc_knob.png"
 )
 
 smtg_target_configure_version_file(PsyBass)
