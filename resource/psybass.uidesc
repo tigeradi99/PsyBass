@@ -3,10 +3,10 @@
 		"version": "1",
 		"bitmaps": {
 			"Background": {
-				"path": "resource\\psyBass_UI.png"
+				"path": "psyBass_UI.png"
 			},
 			"psybass_oscillator_knob": {
-				"path": "resource\\psybass_osc_knob.png"
+				"path": "psybass_osc_knob.png"
 			}
 		},
 		"fonts": {},
