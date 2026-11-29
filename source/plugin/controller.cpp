@@ -48,6 +48,15 @@ namespace psybass {
         osc1Waveform->appendString(STR16("Saw"));
         parameters.addParameter(osc1Waveform);
 
+        parameters.addParameter(
+            STR16("Osc1 Octave"),
+            nullptr,
+            4,
+            0.5,
+            Steinberg::Vst::ParameterInfo::kCanAutomate,
+            kOsc1OctaveId
+            );
+
         return Steinberg::kResultOk;
     }
 

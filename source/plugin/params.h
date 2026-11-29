@@ -17,6 +17,7 @@ namespace psybass {
         kOsc1ModeId = 1001,
         kOsc1CoarseTuneId = 1002,
         kOsc1FineTuneId = 1003,
+        kOsc1OctaveId = 1004,
 
         // Envelope
         kAmpEnvAttackId = 2000,
